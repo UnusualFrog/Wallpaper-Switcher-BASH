@@ -5,7 +5,9 @@ timestamp="`date +%Y%m%d%H%M%S`"
 month="`date +%m`"
 hour_24="`date +%H`"
 
-echo $month $hour_24
+echo "==========================================="
+echo "Current DateTime: $timestamp"
+echo "Month/Hour24:" $month $hour_24
 
 # Set directory of wallpapers
 wallpaperdir="$HOME/Pictures/Wallpaper"
@@ -25,18 +27,16 @@ else
     echo "night time zzzz ;)"
 fi    
 
-
 # Get all files in wallpaperdir into an array
 readarray -d '' array < <(find $wallpaperdir -type f -print0)
 # echo ${array}
 
 
-# # Select file from array using a random index from 0 to the length of the files array
+# Select file from array using a random index from 0 to the length of the files array
 randompic=`printf "%s\n" "${array[RANDOM % ${#array[@]}]}"`
 
-# Print timestamp and chosen wallpaper
-echo "$timestamp"
-echo "$randompic"
+# Print chosen wallpaper
+echo "Wallpaper Chosen: " "$randompic"
 
 # Fix: https://unix.stackexchange.com/questions/596991/crontab-fails-at-switching-backgrounds-linux-mint
 # ./discover_session_bus_address.sh unity
