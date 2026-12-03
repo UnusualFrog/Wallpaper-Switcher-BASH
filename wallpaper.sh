@@ -14,16 +14,16 @@ wallpaperdir="$HOME/Pictures/Wallpaper"
 
 # Determine if Wallpapers should be Holidays/Day/Night based on date and time
 if [ $month == "10" ]; then
-    # wallpaperdir="$HOME/Pictures/Wallpaper/halloween"
+    wallpaperdir="$HOME/Pictures/Wallpaper/halloween"
     echo "happy halloween <|:)"
 elif [ $month == "12" ]; then
-    # wallpaperdir="$HOME/Pictures/Wallpaper/xmas"
+    wallpaperdir="$HOME/Pictures/Wallpaper/xmas"
     echo "seasons greasons :0 XP"
 elif [ $hour_24 -gt "6" ] && [ $hour_24 -lt "20" ]; then
-    # wallpaperdir="$HOME/Pictures/Wallpaper/day"
+    wallpaperdir="$HOME/Pictures/Wallpaper/day"
     echo "day time :)"
 else 
-    # wallpaperdir="$HOME/Pictures/Wallpaper/night"
+    wallpaperdir="$HOME/Pictures/Wallpaper/night"
     echo "night time zzzz ;)"
 fi    
 
